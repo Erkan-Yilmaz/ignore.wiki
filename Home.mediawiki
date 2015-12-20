@@ -1,4 +1,4 @@
-[
+ [
   {
     "height": 263599,
     "hash": 
@@ -27,5 +27,5 @@
     "branchlen": 1,
     "status": "valid-fork"
   }
-]
+ ]
 
